@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barman App — Politica de Privacidad</title>
+  <style>
+    :root {
+      --midnight-950: #0a0e1a;
+      --midnight-900: #0f1729;
+      --midnight-100: #d4d8e8;
+      --amber-400: #d4a017;
+      --copper-400: #b87333;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--midnight-950);
+      color: var(--midnight-100);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    h1 {
+      color: var(--amber-400);
+      font-size: 1.8rem;
+      margin-bottom: 0.25rem;
+    }
+    h2 {
+      color: var(--copper-400);
+      font-size: 1.3rem;
+      margin-top: 2rem;
+      margin-bottom: 0.5rem;
+      border-bottom: 1px solid #1a2040;
+      padding-bottom: 0.3rem;
+    }
+    h3 {
+      color: var(--amber-400);
+      font-size: 1.05rem;
+      margin-top: 1.2rem;
+      margin-bottom: 0.3rem;
+    }
+    p, li { margin-bottom: 0.5rem; }
+    ul { padding-left: 1.5rem; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid #1a2040;
+      padding: 0.5rem 0.75rem;
+      text-align: left;
+    }
+    th { background: var(--midnight-900); color: var(--amber-400); }
+    a { color: var(--amber-400); }
+    .updated {
+      color: #8890a8;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+    .lang-switch {
+      text-align: right;
+      margin-bottom: 1.5rem;
+    }
+    .lang-switch a {
+      background: var(--midnight-900);
+      padding: 0.4rem 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.85rem;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a2040;
+      margin: 3rem 0;
+    }
+    .footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #1a2040;
+      text-align: center;
+      color: #8890a8;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-switch"><a href="#english">English version below</a></div>
+
+    <h1>Politica de Privacidad</h1>
+    <p class="updated">Ultima actualizacion: 14 de marzo de 2026</p>
+
+    <h2>Resumen</h2>
+    <p>Barman App ("Tu Bar Personal") es una aplicacion de recetas de cocteles, batidos y bebidas. Respetamos tu privacidad y recopilamos la minima cantidad de datos necesaria para que la app funcione.</p>
+
+    <h2>Datos que recopilamos</h2>
+
+    <h3>Si usas la app sin cuenta (modo anonimo)</h3>
+    <p><strong>No recopilamos ningun dato personal.</strong> Todo se almacena localmente en tu dispositivo (SQLite). Tus favoritos, inventario de bar, preferencias y historial permanecen exclusivamente en tu telefono.</p>
+
+    <h3>Si creas una cuenta</h3>
+    <ul>
+      <li><strong>Email y contrasena:</strong> para autenticacion. Almacenados de forma segura en Supabase (cifrado en reposo).</li>
+      <li><strong>Favoritos e inventario de bar:</strong> sincronizados con la nube para backup y acceso multi-dispositivo.</li>
+      <li><strong>Perfil de preferencias:</strong> sabores, dificultad, preferencias de alcohol — para personalizar recomendaciones.</li>
+    </ul>
+
+    <h3>Datos que NO recopilamos</h3>
+    <ul>
+      <li>No recopilamos ubicacion, contactos, fotos ni archivos.</li>
+      <li>No usamos cookies de rastreo ni herramientas de analitica de terceros.</li>
+      <li>No vendemos, alquilamos ni compartimos tus datos con terceros.</li>
+      <li>No mostramos publicidad.</li>
+    </ul>
+
+    <h2>Servicios de terceros</h2>
+    <table>
+      <thead>
+        <tr><th>Servicio</th><th>Proposito</th><th>Datos compartidos</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Supabase</td><td>Autenticacion y sincronizacion</td><td>Email, favoritos/inventario (solo con cuenta)</td></tr>
+        <tr><td>Pollinations.ai</td><td>Imagenes y sugerencias AI</td><td>Texto de busqueda (anonimo)</td></tr>
+        <tr><td>Expo/EAS</td><td>Distribucion y notificaciones</td><td>Token de notificaciones (si activadas)</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Almacenamiento y seguridad</h2>
+    <ul>
+      <li>Tokens de autenticacion en almacenamiento cifrado del dispositivo (expo-secure-store).</li>
+      <li>Comunicaciones con Supabase via TLS 1.3.</li>
+      <li>Row Level Security (RLS) — solo puedes acceder a tus propios datos.</li>
+      <li>Contrasenas hasheadas con bcrypt en el servidor.</li>
+    </ul>
+
+    <h2>Notificaciones push</h2>
+    <p>Las notificaciones son <strong>locales</strong> (generadas en tu dispositivo). Puedes activarlas o desactivarlas en Ajustes. No enviamos notificaciones comerciales.</p>
+
+    <h2>Retencion de datos</h2>
+    <ul>
+      <li><strong>Modo anonimo:</strong> los datos existen solo en tu dispositivo. Si desinstalas la app, se eliminan.</li>
+      <li><strong>Con cuenta:</strong> tus datos se conservan mientras tu cuenta este activa. Puedes solicitar la eliminacion contactandonos.</li>
+    </ul>
+
+    <h2>Tus derechos</h2>
+    <ul>
+      <li>Usar la app sin crear cuenta.</li>
+      <li>Eliminar tu cuenta y todos los datos asociados.</li>
+      <li>Desactivar la sincronizacion en la nube.</li>
+      <li>Desactivar las notificaciones.</li>
+      <li>Solicitar una copia de tus datos.</li>
+    </ul>
+
+    <h2>Menores de edad</h2>
+    <p>Barman App incluye una verificacion de edad obligatoria. La app contiene recetas con alcohol y no esta destinada a menores.</p>
+
+    <h2>Contacto</h2>
+    <p>Email: <a href="mailto:alberto@albertoguinda.com">alberto@albertoguinda.com</a><br>
+    GitHub: <a href="https://github.com/albertoguinda/barmanapp">github.com/albertoguinda/barmanapp</a></p>
+
+    <hr id="english">
+
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: March 14, 2026</p>
+
+    <h2>Summary</h2>
+    <p>Barman App ("Tu Bar Personal") is a cocktail, smoothie, and drink recipe app. We respect your privacy and collect the minimum data necessary for the app to function.</p>
+
+    <h2>Data we collect</h2>
+
+    <h3>Without an account (anonymous mode)</h3>
+    <p><strong>We do not collect any personal data.</strong> Everything is stored locally on your device (SQLite).</p>
+
+    <h3>With an account</h3>
+    <ul>
+      <li><strong>Email and password:</strong> for authentication, stored securely on Supabase (encrypted at rest).</li>
+      <li><strong>Favorites and bar inventory:</strong> synced to the cloud for backup and multi-device access.</li>
+      <li><strong>Preference profile:</strong> flavors, difficulty, alcohol preferences — to personalize recommendations.</li>
+    </ul>
+
+    <h3>Data we do NOT collect</h3>
+    <ul>
+      <li>We do not collect location, contacts, photos, or files.</li>
+      <li>We do not use tracking cookies or third-party analytics.</li>
+      <li>We do not sell, rent, or share your data with third parties.</li>
+      <li>We do not show ads.</li>
+    </ul>
+
+    <h2>Third-party services</h2>
+    <table>
+      <thead>
+        <tr><th>Service</th><th>Purpose</th><th>Data shared</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Supabase</td><td>Authentication and sync</td><td>Email, favorites/inventory (account users only)</td></tr>
+        <tr><td>Pollinations.ai</td><td>AI images and suggestions</td><td>Search text (anonymous)</td></tr>
+        <tr><td>Expo/EAS</td><td>Distribution and notifications</td><td>Notification token (if enabled)</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Storage and security</h2>
+    <ul>
+      <li>Auth tokens stored in encrypted device storage (expo-secure-store).</li>
+      <li>Supabase communications via TLS 1.3.</li>
+      <li>Row Level Security (RLS) — you can only access your own data.</li>
+      <li>Passwords bcrypt-hashed on the server.</li>
+    </ul>
+
+    <h2>Push notifications</h2>
+    <p>Notifications are <strong>local</strong> (generated on your device). You can enable or disable them in Settings. We do not send commercial notifications.</p>
+
+    <h2>Data retention</h2>
+    <ul>
+      <li><strong>Anonymous mode:</strong> data exists only on your device. Uninstalling deletes it.</li>
+      <li><strong>With account:</strong> data retained while your account is active. You can request deletion by contacting us.</li>
+    </ul>
+
+    <h2>Your rights</h2>
+    <ul>
+      <li>Use the app without creating an account.</li>
+      <li>Delete your account and all associated data.</li>
+      <li>Disable cloud sync.</li>
+      <li>Disable notifications.</li>
+      <li>Request a copy of your data.</li>
+    </ul>
+
+    <h2>Age restriction</h2>
+    <p>Barman App includes a mandatory age verification gate. The app contains alcoholic drink recipes and is not intended for minors.</p>
+
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:alberto@albertoguinda.com">alberto@albertoguinda.com</a><br>
+    GitHub: <a href="https://github.com/albertoguinda/barmanapp">github.com/albertoguinda/barmanapp</a></p>
+
+    <div class="footer">
+      &copy; 2026 Alberto Guinda — Barman App
+    </div>
+  </div>
+</body>
+</html>
