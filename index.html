@@ -1,242 +1,676 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Barman App — Politica de Privacidad</title>
-  <style>
-    :root {
-      --midnight-950: #0a0e1a;
-      --midnight-900: #0f1729;
-      --midnight-100: #d4d8e8;
-      --amber-400: #d4a017;
-      --copper-400: #b87333;
+
+  <!-- SEO basic -->
+  <title>Barman App — Tu Bar Personal | 165+ Recetas de Cócteles</title>
+  <meta name="description" content="Descubre 165+ recetas de cócteles, batidos y bebidas. Tu bartender personal con IA. Disponible pronto en iOS y Android.">
+  <link rel="canonical" href="https://barmanapp-site.vercel.app/">
+
+  <!-- Hreflang -->
+  <link rel="alternate" hreflang="es" href="https://barmanapp-site.vercel.app/">
+  <link rel="alternate" hreflang="en" href="https://barmanapp-site.vercel.app/#en">
+  <link rel="alternate" hreflang="x-default" href="https://barmanapp-site.vercel.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Barman App — Tu Bar Personal">
+  <meta property="og:description" content="165+ recetas de cócteles y bebidas. Próximamente en iOS y Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://barmanapp-site.vercel.app/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Barman App — Tu Bar Personal">
+  <meta name="twitter:description" content="165+ recetas de cócteles y bebidas. Próximamente en iOS y Android.">
+
+  <!-- JSON-LD: SoftwareApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Barman App",
+    "alternateName": "Tu Bar Personal",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "iOS, Android",
+    "description": "App de recetas de cócteles con inteligencia artificial. Más de 165 recetas curadas de cócteles, batidos y bebidas. Inventario personal, recomendaciones con IA e imágenes generadas.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Alberto Guinda"
     }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: var(--midnight-950);
-      color: var(--midnight-100);
-      line-height: 1.7;
-      padding: 2rem 1rem;
-    }
-    .container { max-width: 720px; margin: 0 auto; }
-    h1 {
-      color: var(--amber-400);
-      font-size: 1.8rem;
-      margin-bottom: 0.25rem;
-    }
-    h2 {
-      color: var(--copper-400);
-      font-size: 1.3rem;
-      margin-top: 2rem;
-      margin-bottom: 0.5rem;
-      border-bottom: 1px solid #1a2040;
-      padding-bottom: 0.3rem;
-    }
-    h3 {
-      color: var(--amber-400);
-      font-size: 1.05rem;
-      margin-top: 1.2rem;
-      margin-bottom: 0.3rem;
-    }
-    p, li { margin-bottom: 0.5rem; }
-    ul { padding-left: 1.5rem; }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-      font-size: 0.9rem;
-    }
-    th, td {
-      border: 1px solid #1a2040;
-      padding: 0.5rem 0.75rem;
-      text-align: left;
-    }
-    th { background: var(--midnight-900); color: var(--amber-400); }
-    a { color: var(--amber-400); }
-    .updated {
-      color: #8890a8;
-      font-size: 0.9rem;
-      margin-bottom: 2rem;
-    }
-    .lang-switch {
-      text-align: right;
-      margin-bottom: 1.5rem;
-    }
-    .lang-switch a {
-      background: var(--midnight-900);
-      padding: 0.4rem 1rem;
-      border-radius: 6px;
-      text-decoration: none;
-      font-size: 0.85rem;
-    }
-    hr {
-      border: none;
-      border-top: 1px solid #1a2040;
-      margin: 3rem 0;
-    }
-    .footer {
-      margin-top: 3rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid #1a2040;
-      text-align: center;
-      color: #8890a8;
-      font-size: 0.85rem;
-    }
-  </style>
+  }
+  </script>
+
+  <!-- JSON-LD: FAQPage (GEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Qué es Barman App?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Barman App es una aplicación móvil gratuita con más de 165 recetas curadas de cócteles, batidos y bebidas. Incluye un inventario personal de ingredientes, recomendaciones personalizadas con IA e imágenes generadas. Disponible próximamente en iOS y Android."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Es gratis Barman App?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Barman App es gratuita y todas las recetas son accesibles sin pago. Existe una suscripción opcional (Bartender Pro) que elimina anuncios y desbloquea funciones premium como favoritos ilimitados y un perfil de paladar avanzado."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Necesito crear una cuenta?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Puedes usar Barman App en modo anónimo sin crear cuenta. Todos tus datos se almacenan localmente en tu dispositivo. La cuenta es opcional y sirve para sincronizar tus favoritos e inventario entre dispositivos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué datos recopila Barman App?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sin cuenta: ningún dato personal. Con cuenta: solo email, favoritos, inventario de bar y perfil de preferencias. No recopilamos ubicación, contactos ni fotos. No vendemos datos a terceros."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuándo se lanza Barman App?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Barman App se encuentra actualmente en desarrollo y estará disponible próximamente en iOS y Android. Puedes registrarte en la lista de espera para ser notificado en el lanzamiento."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿En qué idiomas está disponible?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Barman App está disponible en español e inglés. Las recetas incluyen instrucciones paso a paso en ambos idiomas."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
-  <div class="container">
-    <div class="lang-switch"><a href="#english">English version below</a></div>
 
-    <h1>Politica de Privacidad</h1>
-    <p class="updated">Ultima actualizacion: 14 de marzo de 2026</p>
-
-    <h2>Resumen</h2>
-    <p>Barman App ("Tu Bar Personal") es una aplicacion de recetas de cocteles, batidos y bebidas. Respetamos tu privacidad y recopilamos la minima cantidad de datos necesaria para que la app funcione.</p>
-
-    <h2>Datos que recopilamos</h2>
-
-    <h3>Si usas la app sin cuenta (modo anonimo)</h3>
-    <p><strong>No recopilamos ningun dato personal.</strong> Todo se almacena localmente en tu dispositivo (SQLite). Tus favoritos, inventario de bar, preferencias y historial permanecen exclusivamente en tu telefono.</p>
-
-    <h3>Si creas una cuenta</h3>
-    <ul>
-      <li><strong>Email y contrasena:</strong> para autenticacion. Almacenados de forma segura en Supabase (cifrado en reposo).</li>
-      <li><strong>Favoritos e inventario de bar:</strong> sincronizados con la nube para backup y acceso multi-dispositivo.</li>
-      <li><strong>Perfil de preferencias:</strong> sabores, dificultad, preferencias de alcohol — para personalizar recomendaciones.</li>
-    </ul>
-
-    <h3>Datos que NO recopilamos</h3>
-    <ul>
-      <li>No recopilamos ubicacion, contactos, fotos ni archivos.</li>
-      <li>No usamos cookies de rastreo ni herramientas de analitica de terceros.</li>
-      <li>No vendemos, alquilamos ni compartimos tus datos con terceros.</li>
-      <li>No mostramos publicidad.</li>
-    </ul>
-
-    <h2>Servicios de terceros</h2>
-    <table>
-      <thead>
-        <tr><th>Servicio</th><th>Proposito</th><th>Datos compartidos</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Supabase</td><td>Autenticacion y sincronizacion</td><td>Email, favoritos/inventario (solo con cuenta)</td></tr>
-        <tr><td>Pollinations.ai</td><td>Imagenes y sugerencias AI</td><td>Texto de busqueda (anonimo)</td></tr>
-        <tr><td>Expo/EAS</td><td>Distribucion y notificaciones</td><td>Token de notificaciones (si activadas)</td></tr>
-      </tbody>
-    </table>
-
-    <h2>Almacenamiento y seguridad</h2>
-    <ul>
-      <li>Tokens de autenticacion en almacenamiento cifrado del dispositivo (expo-secure-store).</li>
-      <li>Comunicaciones con Supabase via TLS 1.3.</li>
-      <li>Row Level Security (RLS) — solo puedes acceder a tus propios datos.</li>
-      <li>Contrasenas hasheadas con bcrypt en el servidor.</li>
-    </ul>
-
-    <h2>Notificaciones push</h2>
-    <p>Las notificaciones son <strong>locales</strong> (generadas en tu dispositivo). Puedes activarlas o desactivarlas en Ajustes. No enviamos notificaciones comerciales.</p>
-
-    <h2>Retencion de datos</h2>
-    <ul>
-      <li><strong>Modo anonimo:</strong> los datos existen solo en tu dispositivo. Si desinstalas la app, se eliminan.</li>
-      <li><strong>Con cuenta:</strong> tus datos se conservan mientras tu cuenta este activa. Puedes solicitar la eliminacion contactandonos.</li>
-    </ul>
-
-    <h2>Tus derechos</h2>
-    <ul>
-      <li>Usar la app sin crear cuenta.</li>
-      <li>Eliminar tu cuenta y todos los datos asociados.</li>
-      <li>Desactivar la sincronizacion en la nube.</li>
-      <li>Desactivar las notificaciones.</li>
-      <li>Solicitar una copia de tus datos.</li>
-    </ul>
-
-    <h2>Menores de edad</h2>
-    <p>Barman App incluye una verificacion de edad obligatoria. La app contiene recetas con alcohol y no esta destinada a menores.</p>
-
-    <h2>Contacto</h2>
-    <p>Email: <a href="mailto:alberto@albertoguinda.com">alberto@albertoguinda.com</a><br>
-    GitHub: <a href="https://github.com/albertoguinda/barmanapp">github.com/albertoguinda/barmanapp</a></p>
-
-    <hr id="english">
-
-    <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: March 14, 2026</p>
-
-    <h2>Summary</h2>
-    <p>Barman App ("Tu Bar Personal") is a cocktail, smoothie, and drink recipe app. We respect your privacy and collect the minimum data necessary for the app to function.</p>
-
-    <h2>Data we collect</h2>
-
-    <h3>Without an account (anonymous mode)</h3>
-    <p><strong>We do not collect any personal data.</strong> Everything is stored locally on your device (SQLite).</p>
-
-    <h3>With an account</h3>
-    <ul>
-      <li><strong>Email and password:</strong> for authentication, stored securely on Supabase (encrypted at rest).</li>
-      <li><strong>Favorites and bar inventory:</strong> synced to the cloud for backup and multi-device access.</li>
-      <li><strong>Preference profile:</strong> flavors, difficulty, alcohol preferences — to personalize recommendations.</li>
-    </ul>
-
-    <h3>Data we do NOT collect</h3>
-    <ul>
-      <li>We do not collect location, contacts, photos, or files.</li>
-      <li>We do not use tracking cookies or third-party analytics.</li>
-      <li>We do not sell, rent, or share your data with third parties.</li>
-      <li>We do not show ads.</li>
-    </ul>
-
-    <h2>Third-party services</h2>
-    <table>
-      <thead>
-        <tr><th>Service</th><th>Purpose</th><th>Data shared</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Supabase</td><td>Authentication and sync</td><td>Email, favorites/inventory (account users only)</td></tr>
-        <tr><td>Pollinations.ai</td><td>AI images and suggestions</td><td>Search text (anonymous)</td></tr>
-        <tr><td>Expo/EAS</td><td>Distribution and notifications</td><td>Notification token (if enabled)</td></tr>
-      </tbody>
-    </table>
-
-    <h2>Storage and security</h2>
-    <ul>
-      <li>Auth tokens stored in encrypted device storage (expo-secure-store).</li>
-      <li>Supabase communications via TLS 1.3.</li>
-      <li>Row Level Security (RLS) — you can only access your own data.</li>
-      <li>Passwords bcrypt-hashed on the server.</li>
-    </ul>
-
-    <h2>Push notifications</h2>
-    <p>Notifications are <strong>local</strong> (generated on your device). You can enable or disable them in Settings. We do not send commercial notifications.</p>
-
-    <h2>Data retention</h2>
-    <ul>
-      <li><strong>Anonymous mode:</strong> data exists only on your device. Uninstalling deletes it.</li>
-      <li><strong>With account:</strong> data retained while your account is active. You can request deletion by contacting us.</li>
-    </ul>
-
-    <h2>Your rights</h2>
-    <ul>
-      <li>Use the app without creating an account.</li>
-      <li>Delete your account and all associated data.</li>
-      <li>Disable cloud sync.</li>
-      <li>Disable notifications.</li>
-      <li>Request a copy of your data.</li>
-    </ul>
-
-    <h2>Age restriction</h2>
-    <p>Barman App includes a mandatory age verification gate. The app contains alcoholic drink recipes and is not intended for minors.</p>
-
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:alberto@albertoguinda.com">alberto@albertoguinda.com</a><br>
-    GitHub: <a href="https://github.com/albertoguinda/barmanapp">github.com/albertoguinda/barmanapp</a></p>
-
-    <div class="footer">
-      &copy; 2026 Alberto Guinda — Barman App
+  <!-- ========== NAV ========== -->
+  <nav class="nav" role="navigation">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Barman App</a>
+      <div class="nav-right">
+        <button class="lang-toggle" aria-label="Toggle language">
+          <span class="lang-label">EN</span>
+        </button>
+        <a href="#waitlist" class="btn btn-primary nav-cta">
+          <span class="lang-es">Únete a la lista</span>
+          <span class="lang-en">Join the list</span>
+        </a>
+      </div>
     </div>
-  </div>
+  </nav>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero section" id="hero">
+      <div class="particles" aria-hidden="true">
+        <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+        <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+        <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+        <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-headline">
+            <span class="lang-es">Tu Bar <span class="gradient-text">Personal</span></span>
+            <span class="lang-en">Your <span class="gradient-text">Personal</span> Bar</span>
+          </h1>
+          <p class="hero-sub">
+            <span class="lang-es">Cócteles, batidos y recetas de bebidas. Descubre, crea y domina el arte de la mixología.</span>
+            <span class="lang-en">Cocktails, smoothies and drink recipes. Discover, create and master the art of mixology.</span>
+          </p>
+          <div class="hero-cta-group">
+            <a href="#waitlist" class="btn btn-primary">
+              <span class="lang-es">Avísame cuando lance</span>
+              <span class="lang-en">Notify me at launch</span>
+            </a>
+            <p class="hero-badge">
+              <span class="lang-es">Próximamente en iOS y Android</span>
+              <span class="lang-en">Coming soon to iOS &amp; Android</span>
+            </p>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="cocktail-glass">
+            <div class="glass-garnish"></div>
+            <div class="glass-bowl"><div class="glass-liquid"></div></div>
+            <div class="glass-stem"></div>
+            <div class="glass-base"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ========== FEATURES ========== -->
+    <section class="section" id="features">
+      <div class="container" style="text-align:center">
+        <h2 class="reveal">
+          <span class="lang-es">Todo lo que necesitas para mezclar</span>
+          <span class="lang-en">Everything you need to mix</span>
+        </h2>
+        <div class="features-grid">
+          <div class="glass-card feature-card reveal">
+            <div class="feature-icon">&#127864;</div>
+            <h3>
+              <span class="lang-es">165+ Recetas</span>
+              <span class="lang-en">165+ Recipes</span>
+            </h3>
+            <p>
+              <span class="lang-es">Clásicos, modernos, mocktails y batidos. Instrucciones paso a paso.</span>
+              <span class="lang-en">Classics, modern, mocktails and smoothies. Step-by-step instructions.</span>
+            </p>
+          </div>
+          <div class="glass-card feature-card reveal">
+            <div class="feature-icon">&#127870;</div>
+            <h3>
+              <span class="lang-es">Tu Inventario</span>
+              <span class="lang-en">Your Inventory</span>
+            </h3>
+            <p>
+              <span class="lang-es">Dinos qué tienes y te decimos qué preparar con tus ingredientes.</span>
+              <span class="lang-en">Tell us what you have and we'll tell you what to make.</span>
+            </p>
+          </div>
+          <div class="glass-card feature-card reveal">
+            <div class="feature-icon">&#10024;</div>
+            <h3>
+              <span class="lang-es">IA Creativa</span>
+              <span class="lang-en">Creative AI</span>
+            </h3>
+            <p>
+              <span class="lang-es">Sugerencias inteligentes e imágenes generadas por inteligencia artificial.</span>
+              <span class="lang-en">Smart suggestions and AI-generated images for every drink.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ========== ROULETTE ========== -->
+    <section class="section roulette" id="roulette">
+      <div class="container">
+        <h2 class="reveal">
+          <span class="lang-es">¿Cuál es tu próximo cóctel?</span>
+          <span class="lang-en">What's your next cocktail?</span>
+        </h2>
+        <div class="roulette-display reveal">
+          <div class="roulette-result">
+            <span class="roulette-emoji">&#127864;</span>
+            <span class="lang-es">Pulsa girar</span>
+            <span class="lang-en">Press spin</span>
+          </div>
+        </div>
+        <button id="spin-btn" class="btn btn-primary spin-btn reveal">
+          <span class="lang-es">Girar</span>
+          <span class="lang-en">Spin</span>
+        </button>
+        <p class="roulette-hint reveal">
+          <span class="lang-es">Descubre esta receta y 165+ más en la app</span>
+          <span class="lang-en">Discover this recipe and 165+ more in the app</span>
+        </p>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="section" id="how-it-works">
+      <div class="container" style="text-align:center">
+        <h2 class="reveal">
+          <span class="lang-es">Cómo funciona</span>
+          <span class="lang-en">How it works</span>
+        </h2>
+        <div class="timeline">
+          <div class="timeline-step reveal">
+            <div class="timeline-number">1</div>
+            <h3>
+              <span class="lang-es">Crea tu perfil</span>
+              <span class="lang-en">Create your profile</span>
+            </h3>
+            <p>
+              <span class="lang-es">Tus gustos, sabores favoritos y preferencias. La app aprende de ti.</span>
+              <span class="lang-en">Your tastes, favorite flavors and preferences. The app learns from you.</span>
+            </p>
+          </div>
+          <div class="timeline-step reveal">
+            <div class="timeline-number">2</div>
+            <h3>
+              <span class="lang-es">Explora y descubre</span>
+              <span class="lang-en">Explore and discover</span>
+            </h3>
+            <p>
+              <span class="lang-es">Filtra por ingredientes, tipo, dificultad o deja que la IA te sorprenda.</span>
+              <span class="lang-en">Filter by ingredients, type, difficulty or let AI surprise you.</span>
+            </p>
+          </div>
+          <div class="timeline-step reveal">
+            <div class="timeline-number">3</div>
+            <h3>
+              <span class="lang-es">Prepara como un pro</span>
+              <span class="lang-en">Mix like a pro</span>
+            </h3>
+            <p>
+              <span class="lang-es">Instrucciones paso a paso, imágenes y tips de bartender profesional.</span>
+              <span class="lang-en">Step-by-step instructions, images and professional bartender tips.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PHONE MOCKUP ========== -->
+    <section class="section phone-section" aria-hidden="true">
+      <div class="container" style="text-align:center">
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="mock-card">
+              <div class="mock-card-img">&#127864;</div>
+              <div class="mock-card-title">Espresso Martini</div>
+              <div class="mock-stars">&#9733;&#9733;&#9733;&#9734;&#9734;</div>
+              <div class="mock-pills">
+                <span class="mock-pill">Vodka</span>
+                <span class="mock-pill">Kahlúa</span>
+                <span class="mock-pill">Espresso</span>
+              </div>
+            </div>
+            <div class="mock-card" style="opacity:0.5">
+              <div class="mock-card-img" style="height:60px">&#127865;</div>
+              <div class="mock-card-title">Negroni</div>
+            </div>
+          </div>
+          <div class="mock-nav">
+            <div class="mock-nav-item active"></div>
+            <div class="mock-nav-item"></div>
+            <div class="mock-nav-item"></div>
+            <div class="mock-nav-item"></div>
+            <div class="mock-nav-item"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ========== GAMIFICATION ========== -->
+    <section class="section" id="gamification">
+      <div class="container" style="text-align:center">
+        <h2 class="reveal">
+          <span class="lang-es">Sube de rango</span>
+          <span class="lang-en">Level up your rank</span>
+        </h2>
+        <p class="section-subtitle reveal" style="margin:0 auto var(--space-4)">
+          <span class="lang-es">Gana experiencia preparando cócteles, colecciona cartas y desbloquea logros exclusivos.</span>
+          <span class="lang-en">Earn experience making cocktails, collect cards and unlock exclusive achievements.</span>
+        </p>
+
+        <!-- Gamification feature cards -->
+        <div class="gamification-features reveal">
+          <div class="glass-card gamification-feature-card">
+            <div class="gamification-feature-icon">&#9889;</div>
+            <h3>
+              <span class="lang-es">12 rangos</span>
+              <span class="lang-en">12 ranks</span>
+            </h3>
+            <p>
+              <span class="lang-es">De Novato a Bartender Supremo. Cada bebida que preparas te da XP.</span>
+              <span class="lang-en">From Rookie to Supreme Bartender. Every drink you make earns XP.</span>
+            </p>
+          </div>
+          <div class="glass-card gamification-feature-card">
+            <div class="gamification-feature-icon">&#127183;</div>
+            <h3>
+              <span class="lang-es">165 cartas</span>
+              <span class="lang-en">165 cards</span>
+            </h3>
+            <p>
+              <span class="lang-es">Abre sobres diarios. Colecciona cartas comunes, raras, épicas y legendarias.</span>
+              <span class="lang-en">Open daily packs. Collect common, rare, epic and legendary cards.</span>
+            </p>
+          </div>
+          <div class="glass-card gamification-feature-card">
+            <div class="gamification-feature-icon">&#127942;</div>
+            <h3>
+              <span class="lang-es">45 logros</span>
+              <span class="lang-en">45 achievements</span>
+            </h3>
+            <p>
+              <span class="lang-es">Retos de exploración, preparación, colección y constancia.</span>
+              <span class="lang-en">Exploration, preparation, collection and consistency challenges.</span>
+            </p>
+          </div>
+          <div class="glass-card gamification-feature-card">
+            <div class="gamification-feature-icon">&#128293;</div>
+            <h3>
+              <span class="lang-es">Rachas diarias</span>
+              <span class="lang-en">Daily streaks</span>
+            </h3>
+            <p>
+              <span class="lang-es">Mantén tu racha y multiplica tu XP hasta x2. Recompensas cada día.</span>
+              <span class="lang-en">Keep your streak and multiply XP up to 2x. Rewards every day.</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Ranks preview -->
+        <div class="ranks-preview reveal">
+          <div class="glass-card rank-card">
+            <div class="rank-icon">&#127866;</div>
+            <div>
+              <div class="rank-name">Novato</div>
+              <div class="rank-desc">0 XP</div>
+            </div>
+          </div>
+          <div class="glass-card rank-card">
+            <div class="rank-icon">&#127864;</div>
+            <div>
+              <div class="rank-name">Bartender</div>
+              <div class="rank-desc">1,500 XP</div>
+            </div>
+          </div>
+          <div class="glass-card rank-card">
+            <div class="rank-icon">&#129347;</div>
+            <div>
+              <div class="rank-name">
+                <span class="lang-es">Mixólogo</span>
+                <span class="lang-en">Mixologist</span>
+              </div>
+              <div class="rank-desc">3,000 XP</div>
+            </div>
+          </div>
+          <div class="glass-card rank-card">
+            <div class="rank-icon">&#127942;</div>
+            <div>
+              <div class="rank-name">
+                <span class="lang-es">Bartender Supremo</span>
+                <span class="lang-en">Supreme Bartender</span>
+              </div>
+              <div class="rank-desc">10,000 XP</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quiz -->
+        <h3 class="reveal" style="margin-bottom:var(--space-3);font-family:var(--font-heading)">
+          <span class="lang-es">¿Qué tipo de bartender eres?</span>
+          <span class="lang-en">What type of bartender are you?</span>
+        </h3>
+        <div class="quiz-container reveal"></div>
+
+        <p class="reveal founder-badge-cta">
+          <span class="lang-es">&#128293; Los primeros 500 usuarios reciben el badge "Fundador" exclusivo</span>
+          <span class="lang-en">&#128293; First 500 users get the exclusive "Founder" badge</span>
+        </p>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ========== WAITLIST ========== -->
+    <section class="section waitlist" id="waitlist">
+      <div class="container">
+        <h2 class="reveal">
+          <span class="lang-es">Sé el primero en probarlo</span>
+          <span class="lang-en">Be the first to try it</span>
+        </h2>
+        <p class="section-subtitle reveal" style="margin:0 auto">
+          <span class="lang-es">Únete ahora — los primeros 500 founders obtienen el badge exclusivo y 3 sobres épicos gratis.</span>
+          <span class="lang-en">Join now — the first 500 founders get an exclusive badge and 3 free epic packs.</span>
+        </p>
+        <div class="waitlist-counter reveal">
+          <span class="waitlist-counter-number" id="waitlist-count">247</span>
+          <span class="waitlist-counter-label">
+            <span class="lang-es">ya en la lista</span>
+            <span class="lang-en">already on the list</span>
+          </span>
+        </div>
+
+        <!-- Replace YOUR_FORM_ID with your actual Formspree form ID -->
+        <form id="waitlist-form" class="waitlist-form reveal" action="https://formspree.io/f/mkoqqpqe" method="POST">
+          <input type="email" name="email" class="waitlist-input" required
+            placeholder="tu@email.com" autocomplete="email" aria-label="Email">
+          <button type="submit" class="btn btn-primary">
+            <span class="lang-es">Avísame</span>
+            <span class="lang-en">Notify me</span>
+          </button>
+        </form>
+        <p class="waitlist-disclaimer reveal">
+          <span class="lang-es">Solo una notificación cuando estemos listos.</span>
+          <span class="lang-en">Just one notification when we're ready.</span>
+        </p>
+        <div class="waitlist-error" role="alert" aria-live="polite">
+          <span class="lang-es">Algo salió mal. Inténtalo de nuevo.</span>
+          <span class="lang-en">Something went wrong. Please try again.</span>
+        </div>
+
+        <div class="waitlist-success" aria-live="polite">
+          <div class="waitlist-checkmark">&#10003;</div>
+          <h3>
+            <span class="lang-es">¡Estás dentro!</span>
+            <span class="lang-en">You're in!</span>
+          </h3>
+          <p style="color:var(--midnight-300);margin-top:8px">
+            <span class="lang-es">Te avisaremos cuando lancemos. Gracias por tu interés.</span>
+            <span class="lang-en">We'll notify you at launch. Thanks for your interest.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ========== FAQ ========== -->
+    <section class="section" id="faq">
+      <div class="container" style="text-align:center">
+        <h2 class="reveal">
+          <span class="lang-es">Preguntas frecuentes</span>
+          <span class="lang-en">FAQ</span>
+        </h2>
+        <div class="faq-list reveal">
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>
+                <span class="lang-es">¿Qué es Barman App?</span>
+                <span class="lang-en">What is Barman App?</span>
+              </span>
+            </button>
+            <div class="faq-content" role="region">
+              <div class="faq-content-inner">
+                <span class="lang-es">Barman App es una aplicación móvil gratuita con más de 165 recetas curadas de cócteles, batidos y bebidas. Incluye un inventario personal de ingredientes, recomendaciones personalizadas con IA e imágenes generadas. Disponible próximamente en iOS y Android.</span>
+                <span class="lang-en">Barman App is a free mobile app with 165+ cocktail, smoothie and drink recipes. It includes a personal ingredient inventory, personalized AI recommendations and generated images. Coming soon to iOS and Android.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>
+                <span class="lang-es">¿Es gratis?</span>
+                <span class="lang-en">Is it free?</span>
+              </span>
+            </button>
+            <div class="faq-content" role="region">
+              <div class="faq-content-inner">
+                <span class="lang-es">Sí. Todas las recetas son accesibles gratis. Existe una suscripción opcional (Bartender Pro) que elimina anuncios y desbloquea funciones premium como favoritos ilimitados y perfil de paladar avanzado.</span>
+                <span class="lang-en">Yes. All recipes are free to access. There's an optional subscription (Bartender Pro) that removes ads and unlocks premium features like unlimited favorites and an advanced palate profile.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>
+                <span class="lang-es">¿Necesito crear una cuenta?</span>
+                <span class="lang-en">Do I need to create an account?</span>
+              </span>
+            </button>
+            <div class="faq-content" role="region">
+              <div class="faq-content-inner">
+                <span class="lang-es">No. Puedes usar la app en modo anónimo sin cuenta. Todos tus datos se almacenan localmente. La cuenta es opcional y sirve para sincronizar entre dispositivos.</span>
+                <span class="lang-en">No. You can use the app anonymously without an account. All data is stored locally. An account is optional and used for syncing across devices.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>
+                <span class="lang-es">¿Qué datos recopila?</span>
+                <span class="lang-en">What data does it collect?</span>
+              </span>
+            </button>
+            <div class="faq-content" role="region">
+              <div class="faq-content-inner">
+                <span class="lang-es">Sin cuenta: ningún dato personal. Con cuenta: solo email, favoritos, inventario y preferencias. No recopilamos ubicación, contactos ni fotos. No vendemos datos. <a href="/privacy.html">Política de privacidad completa</a>.</span>
+                <span class="lang-en">Without an account: no personal data. With an account: only email, favorites, inventory and preferences. We don't collect location, contacts or photos. We don't sell data. <a href="/privacy.html">Full privacy policy</a>.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>
+                <span class="lang-es">¿Cuándo se lanza?</span>
+                <span class="lang-en">When does it launch?</span>
+              </span>
+            </button>
+            <div class="faq-content" role="region">
+              <div class="faq-content-inner">
+                <span class="lang-es">Estamos en desarrollo activo. Regístrate en la lista de espera para ser notificado en el lanzamiento en iOS y Android.</span>
+                <span class="lang-en">We're in active development. Sign up for the waitlist to be notified at launch on iOS and Android.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>
+                <span class="lang-es">¿En qué idiomas está disponible?</span>
+                <span class="lang-en">What languages is it available in?</span>
+              </span>
+            </button>
+            <div class="faq-content" role="region">
+              <div class="faq-content-inner">
+                <span class="lang-es">Español e inglés. Las recetas incluyen instrucciones paso a paso en ambos idiomas.</span>
+                <span class="lang-en">Spanish and English. Recipes include step-by-step instructions in both languages.</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ========== TRUST ========== -->
+    <section class="section" id="trust">
+      <div class="container" style="text-align:center">
+        <div class="trust-grid reveal">
+          <div class="trust-item glass-card">
+            <div class="trust-icon">&#128274;</div>
+            <h3>
+              <span class="lang-es">Tu privacidad primero</span>
+              <span class="lang-en">Privacy first</span>
+            </h3>
+            <p>
+              <span class="lang-es">Modo anónimo disponible. Tus datos son tuyos. <a href="/privacy.html">Ver política</a>.</span>
+              <span class="lang-en">Anonymous mode available. Your data is yours. <a href="/privacy.html">See policy</a>.</span>
+            </p>
+          </div>
+          <div class="trust-item glass-card">
+            <div class="trust-icon">&#9889;</div>
+            <h3>
+              <span class="lang-es">Tecnología moderna</span>
+              <span class="lang-en">Modern tech</span>
+            </h3>
+            <p>
+              <span class="lang-es">Construido con Expo, React Native y Supabase.</span>
+              <span class="lang-en">Built with Expo, React Native and Supabase.</span>
+            </p>
+          </div>
+          <div class="trust-item glass-card">
+            <div class="trust-icon">&#127758;</div>
+            <h3>
+              <span class="lang-es">Bilingüe nativo</span>
+              <span class="lang-en">Natively bilingual</span>
+            </h3>
+            <p>
+              <span class="lang-es">Toda la app en español e inglés, desde el día uno.</span>
+              <span class="lang-en">Full app in Spanish and English, from day one.</span>
+            </p>
+          </div>
+        </div>
+        <div class="tech-stack reveal">
+          <span class="tech-badge">Expo</span>
+          <span class="tech-badge">React Native</span>
+          <span class="tech-badge">Supabase</span>
+          <span class="tech-badge">TypeScript</span>
+          <span class="tech-badge">AI</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="/privacy.html">
+          <span class="lang-es">Privacidad</span>
+          <span class="lang-en">Privacy</span>
+        </a>
+        <a href="mailto:alberto@albertoguinda.com">
+          <span class="lang-es">Contacto</span>
+          <span class="lang-en">Contact</span>
+        </a>
+        <a href="https://github.com/albertoguinda/barmanapp">GitHub</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Alberto Guinda — Barman App</p>
+      <button class="lang-toggle" style="margin-top:12px" aria-label="Toggle language">
+        <span class="lang-label">EN</span>
+      </button>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
 </body>
 </html>
